@@ -51,7 +51,7 @@ export async function separarPDF(file: File, onProgresso: (atual: number, total:
 
       let nomeArquivo: string
       if (dados) {
-        const base = sanitizarNome(`${dados.cadastro} - ${dados.nome}`)
+        const base = sanitizarNome(dados.nome)
         nomeArquivo = base
         if (usados.has(base)) {
           let n = 2
